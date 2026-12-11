@@ -1,4 +1,4 @@
-const CACHE = 'cv-v118';
+const CACHE = 'cv-v119';
 const ASSETS = [
   './',
   './index.html',
